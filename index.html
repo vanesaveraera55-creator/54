@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Baireslot | Bono +35% en tu registro</title>
+  <meta name="description" content="Baireslot: reclama tu bono exclusivo del +35% en tu primer depósito. Atención 24/7 por WhatsApp. Solo mayores de 18." />
+  <meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate, max-age=0" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+  <meta name="format-detection" content="telephone=no" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b0b0f;
+      --card: #13131a;
+      --text: #f5f7ff;
+      --muted: #b8bfd9;
+      --accent: #7c5cff; /* brillo violeta estilo Wix */
+      --accent-2: #00e5a8; /* verde para contraste */
+      --danger: #ff3860;
+      --ok: #00d084;
+      --radius: 18px;
+      --shadow: 0 10px 30px rgba(0,0,0,.45);
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font-family: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, "Helvetica Neue", Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+    }
+    .container { max-width: 1100px; margin: 0 auto; padding: 20px; }
+
+    /* HERO */
+    .hero {
+      position: relative; min-height: 92vh; display: grid; place-items: center; overflow: hidden;
+      background: radial-gradient(1200px 600px at 10% 10%, rgba(124,92,255,.15), transparent 60%),
+                  radial-gradient(900px 400px at 90% 20%, rgba(0,229,168,.12), transparent 60%),
+                  linear-gradient(180deg, #0b0b0f 0%, #0f0f17 100%);
+      isolation: isolate;
+    }
+    .hero::after {
+      content: ""; position: absolute; inset: -10%; background: url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=1800&auto=format&fit=crop') center/cover no-repeat; opacity: .16; filter: blur(4px);
+      z-index: -1; transform: scale(1.05);
+    }
+    .hero__card {
+      width: min(960px, 96%); background: linear-gradient(180deg, rgba(19,19,26,.85), rgba(19,19,26,.65));
+      border: 1px solid rgba(255,255,255,.09); border-radius: var(--radius); box-shadow: var(--shadow);
+      padding: clamp(18px, 4vw, 42px); text-align: center; backdrop-filter: blur(6px);
+    }
+    .eyebrow { color: var(--accent-2); font-weight: 700; letter-spacing: .12em; text-transform: uppercase; font-size: .85rem; }
+    h1 { margin: 8px 0 10px; font-size: clamp(28px, 5vw, 52px); line-height: 1.08; }
+    .sub { color: var(--muted); font-size: clamp(14px, 2.2vw, 18px); }
+
+    .cta-row { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; align-items: center; margin-top: 22px; }
+    .btn {
+      --h: 56px; height: var(--h); padding: 0 22px; border-radius: 14px; border: 0; cursor: pointer; font-weight: 700; font-size: 1rem;
+      color: #0c0c10; background: linear-gradient(90deg, var(--accent) 0%, #9b7bff 50%, var(--accent) 100%);
+      background-size: 200% 100%; transition: transform .12s ease, background-position .4s ease;
+      box-shadow: 0 8px 24px rgba(124,92,255,.35), inset 0 0 0 1px rgba(255,255,255,.25);
+    }
+    .btn:hover { transform: translateY(-1px); background-position: 100% 0; }
+    .btn:active { transform: translateY(0); }
+
+    .timer { display: inline-flex; gap: 8px; padding: 10px 14px; border-radius: 12px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.08); font-weight: 700; }
+    .timer .lab { color: var(--muted); font-weight: 600; margin-right: 6px; }
+
+    /* BENEFICIOS */
+    .grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 16px; margin-top: 38px; }
+    .card { grid-column: span 6; background: var(--card); border: 1px solid rgba(255,255,255,.08); border-radius: var(--radius);
+            padding: 18px; box-shadow: var(--shadow); }
+    .card h3 { margin: 6px 0 8px; font-size: 1.1rem; }
+    .card p { margin: 0; color: var(--muted); font-size: .95rem; }
+    .ico { width: 38px; height: 38px; border-radius: 10px; display: inline-grid; place-items: center; margin-bottom: 8px;
+           background: linear-gradient(180deg, rgba(124,92,255,.25), rgba(124,92,255,.05)); border: 1px solid rgba(124,92,255,.35); }
+
+    /* CTA STRIP */
+    .cta-strip { margin: 36px auto 18px; display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; align-items: center; }
+
+    /* FOOTER */
+    footer { text-align: center; color: var(--muted); font-size: .86rem; padding: 32px 12px; border-top: 1px dashed rgba(255,255,255,.1); }
+    .badges { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 12px; }
+    .badge { padding: 6px 10px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); border-radius: 999px; font-size: .78rem; }
+
+    /* RESPONSIVE */
+    @media (max-width: 760px) {
+      .card { grid-column: span 12; }
+      .cta-row { gap: 10px; }
+    }
+  </style>
+
+  <!-- Meta Pixel (reemplaza PIXEL_ID si es necesario) -->
+  <script>
+    const PIXEL_ID = '1804654787136659'; // ← lo cambiamos luego si querés
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod? n.callMethod.apply(n,arguments):n.queue.push(arguments)}; if(!f._fbq)f._fbq=n; n.push=n; n.loaded=!0;n.version='2.0'; n.queue=[]; t=b.createElement(e); t.async=!0; t.src=v; s=b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t,s)}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    if (PIXEL_ID) { fbq('init', PIXEL_ID); fbq('track', 'PageView'); }
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1804654787136659&ev=PageView&noscript=1"/>
+  </noscript>
+</head>
+<body>
+  <header class="container" aria-label="Encabezado" style="display:flex; align-items:center; justify-content:space-between; gap:12px; padding-top:18px;">
+    <div style="display:flex; align-items:center; gap:10px;">
+      <div style="width:38px; height:38px; border-radius:10px; background:linear-gradient(180deg, rgba(0,229,168,.25), rgba(0,229,168,.05)); border:1px solid rgba(0,229,168,.45);"></div>
+      <strong style="font-size:1.1rem; letter-spacing:.5px;">Baireslot</strong>
+    </div>
+    <nav aria-label="Acciones rápidas">
+      <button id="ctaHeader" class="btn" type="button">Reclamar bono</button>
+    </nav>
+  </header>
+
+  <main class="hero">
+    <section class="hero__card container" aria-label="Héroe principal">
+      <div class="eyebrow">Bono exclusivo</div>
+      <h1>+35% en tu primer depósito</h1>
+      <p class="sub">Juega online con atención personalizada por WhatsApp. Seguridad, rapidez y diversión. <strong>Mayores de 18 años.</strong></p>
+
+      <div class="cta-row" role="group" aria-label="Llamados a la acción">
+        <button id="ctaWhatsApp" class="btn" type="button" aria-label="Ir a WhatsApp para reclamar el bono">Reclamar mi bono ahora</button>
+        <div class="timer" aria-live="polite">
+          <span class="lab">Oferta expira en</span>
+          <span id="t-h">00</span>:<span id="t-m">59</span>:<span id="t-s">59</span>
+        </div>
+      </div>
+
+      <div class="grid" aria-label="Beneficios">
+        <div class="card">
+          <div class="ico">💎</div>
+          <h3>Bonificación +35%</h3>
+          <p>Más crédito para empezar a jugar en tus slots favoritos.</p>
+        </div>
+        <div class="card">
+          <div class="ico">📲</div>
+          <h3>Atención por WhatsApp</h3>
+          <p>Soporte directo y rápido para depósitos y retiros.</p>
+        </div>
+        <div class="card">
+          <div class="ico">🔒</div>
+          <h3>Juego responsable</h3>
+          <p>Solo mayores de 18 años. Tu información siempre segura.</p>
+        </div>
+        <div class="card">
+          <div class="ico">⚡</div>
+          <h3>Acceso en 1 clic</h3>
+          <p>Sin registros largos. Vas directo a WhatsApp y listo.</p>
+        </div>
+      </div>
+
+      <div class="cta-strip">
+        <button id="ctaWhatsApp2" class="btn" type="button">¡Quiero mi +35% ahora!</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="badges">
+      <span class="badge">Atención 24/7</span>
+      <span class="badge">Soporte por WhatsApp</span>
+      <span class="badge">Mayoría de edad 18+</span>
+    </div>
+    <p style="margin-top:10px">Baireslot © 2025 · Juego responsable · Promoción por tiempo limitado.</p>
+  </footer>
+
+  <script>
+    // ================== CONFIG ==================
+    // Número de WhatsApp (solo dígitos). Ya en formato AR correcto: 549 + (área sin 0) + (línea sin 15)
+    const PHONE_NUMBER_RAW = '5492233462025'; // ← actualizado
+
+    // Mensaje base editable (UTMs se anexan automáticamente si existen en la URL)
+    const MESSAGE_BASE = 'Hola, quiero reclamar mi bono +35% de Baireslot.';
+
+    // Minutos del contador (se auto-resetea al llegar a 0 para mantener urgencia)
+    const COUNTDOWN_MIN = 60; // 60 minutos
+
+    // ============================================
+
+    // Normaliza número para WhatsApp con regla de AR (549 si empieza con 54 y no trae 9)
+    function normalizeForWhatsApp(num){
+      let n = (num || '').replace(/\D+/g, '');
+      if(n.startsWith('54') && !n.startsWith('549')) n = '549' + n.slice(2);
+      return n;
+    }
+
+    // Captura UTM y otras query params
+    function getQueryParams(){
+      const params = new URLSearchParams(window.location.search);
+      const entries = [];
+      params.forEach((v,k)=>{ entries.push(${k}=${v}) });
+      return entries.length ? \n\nDatos: ${entries.join('&')} : '';
+    }
+
+    function buildWAUrl(){
+      const wa = normalizeForWhatsApp(PHONE_NUMBER_RAW);
+      const extra = getQueryParams();
+      const time = new Date().toLocaleString();
+      const msg = ${MESSAGE_BASE}\nFecha/Hora: ${time}${extra};
+      return https://wa.me/${wa}?text=${encodeURIComponent(msg)};
+    }
+
+    function goWhatsApp(){
+      try { if(window.fbq) fbq('trackCustom', 'Contact'); } catch(e) {}
+      const url = buildWAUrl();
+
+      const sameTab = () => window.location.href = url;
+      const newTab = () => window.open(url, '_blank', 'noopener');
+
+      sameTab();
+      setTimeout(()=>{
+        try { if (!document.hidden && !window.location.hash) newTab(); } catch(e) { newTab(); }
+      }, 800);
+    }
+
+    // Bind CTAs
+    const ctas = ['ctaWhatsApp', 'ctaWhatsApp2', 'ctaHeader'];
+    ctas.forEach(id=>{ const el = document.getElementById(id); if(el) el.addEventListener('click', goWhatsApp); });
+
+    // Countdown simple (resetea al terminar)
+    (function startCountdown(min){
+      let total = Math.max(1, min|0) * 60; // en segundos
+      const $h = document.getElementById('t-h');
+      const $m = document.getElementById('t-m');
+      const $s = document.getElementById('t-s');
+      function tick(){
+        const h = Math.floor(total/3600);
+        const m = Math.floor((total%3600)/60);
+        const s = total%60;
+        $h.textContent = String(h).padStart(2,'0');
+        $m.textContent = String(m).padStart(2,'0');
+        $s.textContent = String(s).padStart(2,'0');
+        total--;
+        if(total < 0){ total = (min|0) * 60; }
+      }
+      tick();
+      setInterval(tick, 1000);
+    })(COUNTDOWN_MIN);
+
+    window.addEventListener('load', ()=>{ window.scrollTo(0,0); });
+  </script>
+</body>
+</html>
